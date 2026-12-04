@@ -94,6 +94,7 @@
     var track = document.getElementById("ticker-track");
     var items = (n && n.items || []).filter(function (i) { return i.title && safeUrl(i.url); }).slice(0, 14);
     track.textContent = "";
+    track.classList.toggle("is-static", !items.length);
     if (!items.length) { track.appendChild(el("span", "ticker__item", "Headlines will appear after the next scheduled update.")); return; }
     function addAll(hidden) {
       items.forEach(function (i) {

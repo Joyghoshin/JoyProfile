@@ -37,6 +37,7 @@
 .ticker__label { flex: none; padding: 10px 14px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, var(--pj-primary), var(--pj-primary-2)); display: flex; align-items: center; }
 .ticker__viewport { position: relative; overflow: hidden; flex: 1; min-width: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
 .ticker__track { display: inline-flex; white-space: nowrap; animation: pj-marquee var(--pj-ticker-dur, 80s) linear infinite; padding: 10px 0; }
+.ticker__track.is-static { animation: none; }
 .ticker:hover .ticker__track, .ticker:focus-within .ticker__track { animation-play-state: paused; }
 .ticker__item { display: inline-flex; align-items: baseline; gap: 8px; padding: 0 26px 0 0; font-size: .88rem; color: var(--pj-text); text-decoration: none; }
 .ticker__item:hover { color: var(--pj-accent); }
