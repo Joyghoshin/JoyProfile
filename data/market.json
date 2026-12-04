@@ -1,13 +1,13 @@
 {
  "status": "live",
- "as_of_ist": "04 Dec 2026, 12:58",
- "market_open": true,
+ "as_of_ist": "04 Dec 2026, 21:38",
+ "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25699.0,
-   "change": 50.5,
+   "value": 25698.9,
+   "change": 50.4,
    "change_pct": 0.2,
    "spark": [
     25663.05,
@@ -24,15 +24,25 @@
     25695.0,
     25684.55,
     25694.2,
-    25699.0
+    25692.6,
+    25730.35,
+    25709.6,
+    25725.65,
+    25728.8,
+    25714.65,
+    25681.15,
+    25707.8,
+    25709.6,
+    25742.3,
+    25698.9
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83848.45,
-   "change": 481.09,
-   "change_pct": 0.58,
+   "value": 83796.94,
+   "change": 429.57,
+   "change_pct": 0.52,
    "spark": [
     83588.19,
     83380.15,
@@ -47,62 +57,73 @@
     83844.0,
     83843.92,
     83821.77,
-    83848.45
+    83827.9,
+    83819.99,
+    83951.88,
+    83869.14,
+    83917.12,
+    83910.72,
+    83866.11,
+    83742.3,
+    83838.47,
+    83823.59,
+    83893.06,
+    83796.94
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "AXISBANK",
-   "price": 1456.2,
-   "change_pct": 3.46
+   "symbol": "HCLTECH",
+   "price": 1438.8,
+   "change_pct": 4.37
   },
   {
-   "symbol": "HCLTECH",
-   "price": 1420.7,
-   "change_pct": 3.06
+   "symbol": "WIPRO",
+   "price": 195.49,
+   "change_pct": 2.59
+  },
+  {
+   "symbol": "AXISBANK",
+   "price": 1443.0,
+   "change_pct": 2.52
   },
   {
    "symbol": "KOTAKBANK",
-   "price": 530.3,
-   "change_pct": 2.5
+   "price": 529.95,
+   "change_pct": 2.44
   },
   {
-   "symbol": "APOLLOHOSP",
-   "price": 9301.5,
-   "change_pct": 2.12
-  },
-  {
-   "symbol": "HINDUNILVR",
-   "price": 2210.0,
-   "change_pct": 1.97
+   "symbol": "TECHM",
+   "price": 913.9,
+   "change_pct": 2.0
   }
  ],
  "losers": [
   {
-   "symbol": "TRENT",
-   "price": 3316.3,
-   "change_pct": -3.74
+   "symbol": "ULTRACEMCO",
+   "price": 11869.0,
+   "change_pct": -2.9
   },
   {
    "symbol": "BAJFINANCE",
-   "price": 1060.6,
+   "price": 1060.5,
    "change_pct": -2.8
   },
   {
-   "symbol": "BAJAJFINSV",
-   "price": 1780.7,
-   "change_pct": -2.05
+   "symbol": "TRENT",
+   "price": 3354.3,
+   "change_pct": -2.63
   },
   {
-   "symbol": "ULTRACEMCO",
-   "price": 11980.0,
-   "change_pct": -1.99
+   "symbol": "BAJAJFINSV",
+   "price": 1776.6,
+   "change_pct": -2.28
   },
   {
    "symbol": "DRREDDY",
-   "price": 1380.0,
-   "change_pct": -1.78
+   "price": 1383.6,
+   "change_pct": -1.52
   }
  ]
 }
