@@ -56,14 +56,17 @@
 }
 
 /* ---------- top bar: indices + headlines above the nav ---------- */
-.topbar { display: flex; align-items: stretch; background: var(--pj-bg-soft); border-bottom: 1px solid var(--pj-border); font-size: .82rem; position: relative; z-index: 60; }
-.topbar__label { flex: none; display: flex; align-items: center; gap: 7px; padding: 0 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .7rem; color: #fff; background: linear-gradient(135deg, var(--pj-primary), var(--pj-primary-2)); }
+.topbar { background: var(--pj-bg-soft); border-bottom: 1px solid var(--pj-border); font-size: .82rem; position: relative; z-index: 60; }
+.topbar__row { display: flex; align-items: stretch; }
+.topbar__row + .topbar__row { border-top: 1px solid var(--pj-border); }
+.topbar__row.is-open .topbar__label { background: linear-gradient(135deg, #059669, #10b981); }
+.topbar__label { flex: none; min-width: 78px; justify-content: center; display: flex; align-items: center; gap: 7px; padding: 0 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .7rem; color: #fff; background: linear-gradient(135deg, var(--pj-primary), var(--pj-primary-2)); }
 .topbar__dot { width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: pj-blink 1.6s infinite; }
 @keyframes pj-blink { 50% { opacity: .3; } }
 .topbar__viewport { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent); mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent); }
 .topbar__track { display: inline-flex; white-space: nowrap; padding: 8px 0; animation: pj-marquee var(--pj-ticker-dur, 80s) linear infinite; }
 .topbar__track.is-static { animation: none; }
-.topbar:hover .topbar__track, .topbar:focus-within .topbar__track { animation-play-state: paused; }
+.topbar__row:hover .topbar__track, .topbar__row:focus-within .topbar__track { animation-play-state: paused; }
 .tb-item { display: inline-flex; align-items: baseline; gap: 8px; padding-right: 30px; color: var(--pj-text); text-decoration: none; }
 .tb-news::before { content: "●"; color: var(--pj-primary); font-size: .5rem; align-self: center; }
 a.tb-item:hover .tb-title { color: var(--pj-accent); }

@@ -90,52 +90,32 @@
       (m.as_of_ist ? " · as of " + m.as_of_ist + " IST" : "");
   }
 
-  // ---------- top bar: indices + headlines, one scrolling line above the nav ----------
+  // ---------- top bar: row 1 = headlines, row 2 = indices + movers, both scrolling ----------
   var topbar = null;
   function ensureTopbar() {
     if (topbar) return topbar;
     topbar = el("div", "topbar");
     topbar.setAttribute("role", "region");
-    topbar.setAttribute("aria-label", "Market indices and latest headlines");
-    var label = el("div", "topbar__label");
-    label.appendChild(el("span", "topbar__dot"));
-    label.appendChild(el("span", null, "Live"));
-    var vp = el("div", "topbar__viewport");
-    var track = el("div", "topbar__track");
-    track.id = "topbar-track";
-    vp.appendChild(track); topbar.appendChild(label); topbar.appendChild(vp);
+    topbar.setAttribute("aria-label", "Latest headlines and market movers");
     document.body.insertBefore(topbar, document.body.firstChild);
     return topbar;
   }
 
-  function buildTopbar(market, news) {
-    var track = ensureTopbar().querySelector("#topbar-track");
-    var entries = [];
-    if (market && market.status === "live") {
-      (market.indices || []).slice(0, 2).forEach(function (ix) {
-        var a = el("span", "tb-item tb-index");
-        a.appendChild(el("span", "tb-name", ix.name));
-        a.appendChild(el("span", "tb-val", num(ix.value, 2)));
-        a.appendChild(el("span", "tb-chg " + cls(ix.change_pct),
-          (ix.change_pct >= 0 ? "▲ " : "▼ ") + signed(ix.change_pct, 2) + "%"));
-        entries.push(a);
-      });
-    }
-    ((news && news.items) || []).filter(function (i) { return i.title && safeUrl(i.url); })
-      .slice(0, 14).forEach(function (i) {
-        var a = el("a", "tb-item tb-news");
-        a.href = safeUrl(i.url); a.target = "_blank"; a.rel = "noopener noreferrer";
-        a.appendChild(el("span", "tb-title", i.title));
-        if (i.source) a.appendChild(el("span", "tb-src", i.source));
-        entries.push(a);
-      });
-    track.textContent = "";
+  // One scrolling row. entries: DOM nodes; emptyText shows (static) when there are none.
+  function addRow(labelText, entries, emptyText, extraClass) {
+    var row = el("div", "topbar__row" + (extraClass ? " " + extraClass : ""));
+    var label = el("div", "topbar__label");
+    label.appendChild(el("span", "topbar__dot"));
+    label.appendChild(el("span", null, labelText));
+    var vp = el("div", "topbar__viewport");
+    var track = el("div", "topbar__track");
+    vp.appendChild(track); row.appendChild(label); row.appendChild(vp);
+    ensureTopbar().appendChild(row);
     if (!entries.length) {
       track.classList.add("is-static");
-      track.appendChild(el("span", "tb-item", "Market data and headlines appear after the next scheduled update."));
+      track.appendChild(el("span", "tb-item", emptyText));
       return;
     }
-    track.classList.remove("is-static");
     entries.forEach(function (e) { track.appendChild(e); });
     entries.forEach(function (e) {           // second copy makes the loop seamless
       var c = e.cloneNode(true);
@@ -144,6 +124,36 @@
       track.appendChild(c);
     });
     track.style.setProperty("--pj-ticker-dur", Math.max(45, entries.length * 7) + "s");
+  }
+
+  function quote(name, value, pct, price) {
+    var a = el("span", "tb-item tb-index");
+    a.appendChild(el("span", "tb-name", name));
+    a.appendChild(el("span", "tb-val", price ? "₹" + num(value, 2) : num(value, 2)));
+    a.appendChild(el("span", "tb-chg " + cls(pct), (pct >= 0 ? "▲ " : "▼ ") + signed(pct, 2) + "%"));
+    return a;
+  }
+
+  function buildTopbar(market, news) {
+    var newsEntries = ((news && news.items) || []).filter(function (i) { return i.title && safeUrl(i.url); })
+      .slice(0, 14).map(function (i) {
+        var a = el("a", "tb-item tb-news");
+        a.href = safeUrl(i.url); a.target = "_blank"; a.rel = "noopener noreferrer";
+        a.appendChild(el("span", "tb-title", i.title));
+        if (i.source) a.appendChild(el("span", "tb-src", i.source));
+        return a;
+      });
+    addRow("News", newsEntries, "Headlines appear after the next scheduled update.");
+
+    var mk = [];
+    var open = false;
+    if (market && market.status === "live") {
+      open = !!market.market_open;
+      (market.indices || []).slice(0, 2).forEach(function (ix) { mk.push(quote(ix.name, ix.value, ix.change_pct)); });
+      (market.gainers || []).slice(0, 5).forEach(function (r) { mk.push(quote(r.symbol, r.price, r.change_pct, true)); });
+      (market.losers || []).slice(0, 5).forEach(function (r) { mk.push(quote(r.symbol, r.price, r.change_pct, true)); });
+    }
+    addRow("Markets", mk, "Market data appears after the next scheduled update.", open ? "is-open" : "");
     var upd = document.getElementById("pulse-news-updated");
     if (upd && news && news.updated_ist) upd.textContent = "Headlines updated " + news.updated_ist + " IST";
   }
