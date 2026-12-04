@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="phase1-styles.css" />
   <link rel="stylesheet" href="phase2-styles.css" />
   <link rel="stylesheet" href="phase3-styles.css" />
+  <link rel="stylesheet" href="phase4-styles.css" />
 
   <style>
     * { box-sizing: border-box; }
@@ -172,6 +173,30 @@
 </div>
     </div>
     <a href="#about" class="scroll-cue" aria-label="Scroll to About">Scroll</a>
+  </section>
+
+  <!-- ============ MARKET PULSE (live strip) ============ -->
+  <section class="pulse" id="pulse" aria-label="Market pulse">
+    <div class="pulse__head">
+      <h2 class="pulse__title">Market Pulse <small>live from my apps</small></h2>
+      <span class="pulse__status"><span class="pulse__dot" id="pulse-dot"></span><span id="pulse-status">Loading…</span></span>
+    </div>
+    <div class="pulse__grid">
+      <div id="pulse-indices" style="display:contents">
+        <div class="pulse-card pulse-card--index"><div class="pulse-skel" style="width:50%"></div><div class="pulse-skel" style="width:80%;height:1.7rem;margin-top:8px"></div></div>
+        <div class="pulse-card pulse-card--index"><div class="pulse-skel" style="width:50%"></div><div class="pulse-skel" style="width:80%;height:1.7rem;margin-top:8px"></div></div>
+      </div>
+      <div class="pulse-card pulse-card--list"><h3>Top gainers</h3><ul class="pulse-list" id="pulse-gainers"><li><span class="pulse-skel" style="width:100%"></span></li></ul></div>
+      <div class="pulse-card pulse-card--list"><h3>Top losers</h3><ul class="pulse-list" id="pulse-losers"><li><span class="pulse-skel" style="width:100%"></span></li></ul></div>
+    </div>
+    <div class="ticker" role="region" aria-label="Latest headlines">
+      <div class="ticker__label">News</div>
+      <div class="ticker__viewport"><div class="ticker__track" id="ticker-track"></div></div>
+    </div>
+    <div class="pulse__foot">
+      <span id="pulse-news-updated">Headlines refresh automatically.</span>
+      <span>The same data engine powers <a href="https://dalalstreet-y333.onrender.com/" target="_blank" rel="noopener">Dalal Street AI</a>. Not investment advice.</span>
+    </div>
   </section>
 
   <!-- ============ ABOUT ============ -->
@@ -629,6 +654,7 @@
   <script src="phase1-scripts.js" defer></script>
   <script src="phase2-scripts.js" defer></script>
   <script src="phase3-scripts.js" defer></script>
+  <script src="phase4-scripts.js" defer></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
