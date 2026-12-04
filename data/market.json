@@ -1,3 +1,108 @@
 {
- "status": "pending"
+ "status": "live",
+ "as_of_ist": "04 Dec 2026, 12:58",
+ "market_open": true,
+ "indices": [
+  {
+   "name": "Nifty 50",
+   "symbol": "^NSEI",
+   "value": 25699.0,
+   "change": 50.5,
+   "change_pct": 0.2,
+   "spark": [
+    25663.05,
+    25593.7,
+    25625.6,
+    25668.4,
+    25680.9,
+    25767.5,
+    25770.65,
+    25788.4,
+    25774.65,
+    25731.6,
+    25695.65,
+    25695.0,
+    25684.55,
+    25694.2,
+    25699.0
+   ]
+  },
+  {
+   "name": "Sensex",
+   "symbol": "^BSESN",
+   "value": 83848.45,
+   "change": 481.09,
+   "change_pct": 0.58,
+   "spark": [
+    83588.19,
+    83380.15,
+    83496.5,
+    83683.79,
+    83755.1,
+    84034.21,
+    84060.5,
+    84116.98,
+    84096.84,
+    83945.98,
+    83844.0,
+    83843.92,
+    83821.77,
+    83848.45
+   ]
+  }
+ ],
+ "gainers": [
+  {
+   "symbol": "AXISBANK",
+   "price": 1456.2,
+   "change_pct": 3.46
+  },
+  {
+   "symbol": "HCLTECH",
+   "price": 1420.7,
+   "change_pct": 3.06
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "price": 530.3,
+   "change_pct": 2.5
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "price": 9301.5,
+   "change_pct": 2.12
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "price": 2210.0,
+   "change_pct": 1.97
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "TRENT",
+   "price": 3316.3,
+   "change_pct": -3.74
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "price": 1060.6,
+   "change_pct": -2.8
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "price": 1780.7,
+   "change_pct": -2.05
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "price": 11980.0,
+   "change_pct": -1.99
+  },
+  {
+   "symbol": "DRREDDY",
+   "price": 1380.0,
+   "change_pct": -1.78
+  }
+ ]
 }
