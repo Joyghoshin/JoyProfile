@@ -90,30 +90,71 @@
       (m.as_of_ist ? " · as of " + m.as_of_ist + " IST" : "");
   }
 
-  function renderNews(n) {
-    var track = document.getElementById("ticker-track");
-    var items = (n && n.items || []).filter(function (i) { return i.title && safeUrl(i.url); }).slice(0, 14);
-    track.textContent = "";
-    track.classList.toggle("is-static", !items.length);
-    if (!items.length) { track.appendChild(el("span", "ticker__item", "Headlines will appear after the next scheduled update.")); return; }
-    function addAll(hidden) {
-      items.forEach(function (i) {
-        var a = el("a", "ticker__item");
-        a.href = safeUrl(i.url); a.target = "_blank"; a.rel = "noopener noreferrer";
-        if (hidden) { a.setAttribute("aria-hidden", "true"); a.tabIndex = -1; }
-        a.appendChild(el("span", "t", i.title));
-        if (i.source) a.appendChild(el("span", "src", i.source));
-        track.appendChild(a);
+  // ---------- top bar: indices + headlines, one scrolling line above the nav ----------
+  var topbar = null;
+  function ensureTopbar() {
+    if (topbar) return topbar;
+    topbar = el("div", "topbar");
+    topbar.setAttribute("role", "region");
+    topbar.setAttribute("aria-label", "Market indices and latest headlines");
+    var label = el("div", "topbar__label");
+    label.appendChild(el("span", "topbar__dot"));
+    label.appendChild(el("span", null, "Live"));
+    var vp = el("div", "topbar__viewport");
+    var track = el("div", "topbar__track");
+    track.id = "topbar-track";
+    vp.appendChild(track); topbar.appendChild(label); topbar.appendChild(vp);
+    document.body.insertBefore(topbar, document.body.firstChild);
+    return topbar;
+  }
+
+  function buildTopbar(market, news) {
+    var track = ensureTopbar().querySelector("#topbar-track");
+    var entries = [];
+    if (market && market.status === "live") {
+      (market.indices || []).slice(0, 2).forEach(function (ix) {
+        var a = el("span", "tb-item tb-index");
+        a.appendChild(el("span", "tb-name", ix.name));
+        a.appendChild(el("span", "tb-val", num(ix.value, 2)));
+        a.appendChild(el("span", "tb-chg " + cls(ix.change_pct),
+          (ix.change_pct >= 0 ? "▲ " : "▼ ") + signed(ix.change_pct, 2) + "%"));
+        entries.push(a);
       });
     }
-    addAll(false); addAll(true); // second copy makes the loop seamless
-    track.style.setProperty("--pj-ticker-dur", Math.max(40, items.length * 7) + "s");
+    ((news && news.items) || []).filter(function (i) { return i.title && safeUrl(i.url); })
+      .slice(0, 14).forEach(function (i) {
+        var a = el("a", "tb-item tb-news");
+        a.href = safeUrl(i.url); a.target = "_blank"; a.rel = "noopener noreferrer";
+        a.appendChild(el("span", "tb-title", i.title));
+        if (i.source) a.appendChild(el("span", "tb-src", i.source));
+        entries.push(a);
+      });
+    track.textContent = "";
+    if (!entries.length) {
+      track.classList.add("is-static");
+      track.appendChild(el("span", "tb-item", "Market data and headlines appear after the next scheduled update."));
+      return;
+    }
+    track.classList.remove("is-static");
+    entries.forEach(function (e) { track.appendChild(e); });
+    entries.forEach(function (e) {           // second copy makes the loop seamless
+      var c = e.cloneNode(true);
+      c.setAttribute("aria-hidden", "true");
+      if (c.tagName === "A") c.tabIndex = -1;
+      track.appendChild(c);
+    });
+    track.style.setProperty("--pj-ticker-dur", Math.max(45, entries.length * 7) + "s");
     var upd = document.getElementById("pulse-news-updated");
-    if (upd && n.updated_ist) upd.textContent = "Headlines updated " + n.updated_ist + " IST";
+    if (upd && news && news.updated_ist) upd.textContent = "Headlines updated " + news.updated_ist + " IST";
   }
+
+  var marketData = null, newsData = null;
+  var settled = 0;
+  function settle() { if (++settled === 2) buildTopbar(marketData, newsData); }
 
   getJSON("data/market.json").then(function (m) {
     if (m.status !== "live") throw new Error("pending");
+    marketData = m;
     renderStatus(m); renderIndices(m.indices);
     renderList("pulse-gainers", m.gainers); renderList("pulse-losers", m.losers);
   }).catch(function () {
@@ -123,7 +164,7 @@
       var ul = document.getElementById(id); ul.textContent = "";
       ul.appendChild(el("li", "pulse-empty", "Updates automatically on market days."));
     });
-  });
+  }).then(settle, settle);
 
-  getJSON("data/news.json").then(renderNews).catch(function () { renderNews(null); });
+  getJSON("data/news.json").then(function (n) { newsData = n; }).catch(function () {}).then(settle);
 })();
