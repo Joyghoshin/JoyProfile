@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="phase2-styles.css" />
   <link rel="stylesheet" href="phase3-styles.css" />
   <link rel="stylesheet" href="phase4-styles.css" />
+  <link rel="stylesheet" href="phase5-usage.css" />
 
   <style>
     * { box-sizing: border-box; }
@@ -193,6 +194,32 @@
       <span id="pulse-news-updated">Headlines refresh automatically.</span>
       <span>The same data engine powers <a href="https://dalalstreet-y333.onrender.com/" target="_blank" rel="noopener">Dalal Street AI</a>. Not investment advice.</span>
     </div>
+  </section>
+
+  <!-- ============ LLM USAGE DASHBOARD ============ -->
+  <section class="usage" id="usage" aria-label="LLM usage across my apps">
+    <div class="usage__head">
+      <h2 class="usage__title">LLM usage <small>across my AI apps</small></h2>
+      <div class="usage__range" role="group" aria-label="Date range">
+        <button type="button" data-days="7" aria-pressed="false">7 days</button>
+        <button type="button" data-days="14" aria-pressed="false">14 days</button>
+        <button type="button" data-days="30" class="is-on" aria-pressed="true">30 days</button>
+      </div>
+    </div>
+    <div class="usage__tiles" id="usage-tiles"></div>
+    <div class="usage__grid">
+      <div class="ucard ucard--chart">
+        <h3>Calls per day, by app</h3>
+        <div class="uchart" id="usage-chart"></div>
+        <ul class="ulegend" id="usage-legend"></ul>
+        <details class="utable-wrap"><summary>View as table</summary><div id="usage-table"></div></details>
+      </div>
+      <div class="ucard ucard--models">
+        <h3>Top models</h3>
+        <div id="usage-models"></div>
+      </div>
+    </div>
+    <p class="usage__foot" id="usage-foot"></p>
   </section>
 
   <!-- ============ ABOUT ============ -->
@@ -651,6 +678,7 @@
   <script src="phase2-scripts.js" defer></script>
   <script src="phase3-scripts.js" defer></script>
   <script src="phase4-scripts.js" defer></script>
+  <script src="phase5-usage.js" defer></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
