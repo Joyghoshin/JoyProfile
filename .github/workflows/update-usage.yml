@@ -1,0 +1,37 @@
+name: Update LLM usage
+
+on:
+  schedule:
+    - cron: "40 * * * *"   # hourly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-usage
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch usage counts
+        env:
+          CONVEX_URL: https://quixotic-pigeon-152.convex.cloud
+          DASHBOARD_PASSWORD: ${{ secrets.DASHBOARD_PASSWORD }}
+        run: python scripts/update_usage.py
+        continue-on-error: true   # a failed fetch keeps the previous good file
+      - name: Commit changes
+        run: |
+          git config user.name "usage-bot"
+          git config user.email "usage-bot@users.noreply.github.com"
+          git add data/usage.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "chore: update LLM usage data"
+          git pull --rebase origin main
+          git push
