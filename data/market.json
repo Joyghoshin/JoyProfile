@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "07 Dec 2026, 19:49",
+ "as_of_ist": "08 Dec 2026, 05:01",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25921.2,
-   "change": 222.3,
-   "change_pct": 0.87,
+   "value": 25698.9,
+   "change": 50.4,
+   "change_pct": 0.2,
    "spark": [
     25721.75,
     25790.9,
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 84199.85,
-   "change": 402.91,
-   "change_pct": 0.48,
+   "value": 83796.94,
+   "change": 429.57,
+   "change_pct": 0.52,
    "spark": [
     83884.97,
     84079.61,
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "TECHM",
-   "price": 963.05,
-   "change_pct": 5.38
-  },
-  {
    "symbol": "HCLTECH",
-   "price": 1512.0,
-   "change_pct": 5.09
+   "price": 1438.8,
+   "change_pct": 4.37
   },
   {
-   "symbol": "TCS",
-   "price": 2664.6,
-   "change_pct": 4.66
+   "symbol": "WIPRO",
+   "price": 195.49,
+   "change_pct": 2.59
   },
   {
-   "symbol": "INFY",
-   "price": 1221.9,
-   "change_pct": 4.32
+   "symbol": "AXISBANK",
+   "price": 1443.0,
+   "change_pct": 2.52
   },
   {
-   "symbol": "DRREDDY",
-   "price": 1437.0,
-   "change_pct": 3.86
+   "symbol": "KOTAKBANK",
+   "price": 529.95,
+   "change_pct": 2.44
+  },
+  {
+   "symbol": "TECHM",
+   "price": 913.9,
+   "change_pct": 2.0
   }
  ],
  "losers": [
   {
-   "symbol": "KOTAKBANK",
-   "price": 522.4,
-   "change_pct": -1.42
+   "symbol": "ULTRACEMCO",
+   "price": 11869.0,
+   "change_pct": -2.9
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "price": 1060.5,
+   "change_pct": -2.8
   },
   {
    "symbol": "TRENT",
-   "price": 3321.1,
-   "change_pct": -0.99
+   "price": 3354.3,
+   "change_pct": -2.63
   },
   {
-   "symbol": "ASIANPAINT",
-   "price": 2553.0,
-   "change_pct": -0.9
+   "symbol": "BAJAJFINSV",
+   "price": 1776.6,
+   "change_pct": -2.28
   },
   {
-   "symbol": "ICICIBANK",
-   "price": 1652.2,
-   "change_pct": -0.65
-  },
-  {
-   "symbol": "M&M",
-   "price": 3370.0,
-   "change_pct": -0.44
+   "symbol": "DRREDDY",
+   "price": 1383.6,
+   "change_pct": -1.52
   }
  ]
 }
