@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "11 Dec 2026, 00:29",
+ "as_of_ist": "11 Dec 2026, 08:29",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25963.35,
-   "change": 28.0,
-   "change_pct": 0.11,
+   "value": 25719.45,
+   "change": -243.9,
+   "change_pct": -0.94,
    "spark": [
     25989.25,
     25930.95,
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 84512.45,
-   "change": 105.52,
-   "change_pct": 0.13,
+   "value": 83839.77,
+   "change": -672.68,
+   "change_pct": -0.8,
    "spark": [
     84732.63,
     84577.63,
@@ -74,24 +74,24 @@
  ],
  "gainers": [
   {
-   "symbol": "HCLTECH",
-   "price": 1604.6,
-   "change_pct": 3.19
+   "symbol": "BEL",
+   "price": 419.3,
+   "change_pct": 1.85
   },
   {
-   "symbol": "POWERGRID",
-   "price": 269.0,
-   "change_pct": 2.44
+   "symbol": "M&M",
+   "price": 3406.0,
+   "change_pct": 1.19
   },
   {
-   "symbol": "INFY",
-   "price": 1252.8,
-   "change_pct": 1.94
+   "symbol": "MARUTI",
+   "price": 13659.0,
+   "change_pct": 1.18
   },
   {
-   "symbol": "TCS",
-   "price": 2693.0,
-   "change_pct": 0.97
+   "symbol": "GRASIM",
+   "price": 3171.1,
+   "change_pct": 1.02
   },
   {
    "symbol": "BAJFINANCE",
@@ -101,29 +101,29 @@
  ],
  "losers": [
   {
-   "symbol": "HEROMOTOCO",
-   "price": 5435.0,
-   "change_pct": -2.51
+   "symbol": "RELIANCE",
+   "price": 1278.8,
+   "change_pct": -3.48
   },
   {
-   "symbol": "ADANIENT",
-   "price": 2514.0,
-   "change_pct": -2.06
+   "symbol": "JSWSTEEL",
+   "price": 1315.0,
+   "change_pct": -3.21
   },
   {
-   "symbol": "ONGC",
-   "price": 221.59,
-   "change_pct": -1.52
+   "symbol": "HCLTECH",
+   "price": 1556.5,
+   "change_pct": -3.0
   },
   {
-   "symbol": "NTPC",
-   "price": 317.8,
-   "change_pct": -1.46
+   "symbol": "WIPRO",
+   "price": 200.03,
+   "change_pct": -2.09
   },
   {
-   "symbol": "TITAN",
-   "price": 4765.8,
-   "change_pct": -1.3
+   "symbol": "INFY",
+   "price": 1228.0,
+   "change_pct": -1.98
   }
  ]
 }
