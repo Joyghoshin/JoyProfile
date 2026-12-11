@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "11 Dec 2026, 11:32",
- "market_open": true,
+ "as_of_ist": "12 Dec 2026, 01:44",
+ "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25664.95,
-   "change": -54.5,
-   "change_pct": -0.21,
+   "value": 25719.45,
+   "change": -243.9,
+   "change_pct": -0.94,
    "spark": [
     25667.95,
     25711.85,
@@ -19,15 +19,30 @@
     25671.1,
     25640.45,
     25666.15,
-    25664.95
+    25697.45,
+    25690.9,
+    25690.95,
+    25776.45,
+    25819.0,
+    25866.6,
+    25873.8,
+    25885.5,
+    25887.75,
+    25896.6,
+    25936.85,
+    25911.65,
+    25906.5,
+    25918.85,
+    25909.75,
+    25942.55
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83576.51,
-   "change": -263.27,
-   "change_pct": -0.31,
+   "value": 83839.77,
+   "change": -672.68,
+   "change_pct": -0.8,
    "spark": [
     83674.19,
     83843.99,
@@ -37,62 +52,78 @@
     83626.35,
     83695.16,
     83580.5,
-    83576.51
+    83653.15,
+    83765.09,
+    83744.06,
+    83745.79,
+    84024.97,
+    84203.64,
+    84400.18,
+    84397.46,
+    84462.98,
+    84478.19,
+    84497.56,
+    84639.55,
+    84570.11,
+    84551.33,
+    84596.18,
+    84554.27,
+    84623.69
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "TMPV",
-   "price": 268.35,
-   "change_pct": 4.01
+   "symbol": "BEL",
+   "price": 419.3,
+   "change_pct": 1.85
   },
   {
-   "symbol": "NTPC",
-   "price": 320.3,
-   "change_pct": 2.15
+   "symbol": "M&M",
+   "price": 3406.0,
+   "change_pct": 1.19
   },
   {
-   "symbol": "CIPLA",
-   "price": 1502.0,
+   "symbol": "MARUTI",
+   "price": 13659.0,
+   "change_pct": 1.18
+  },
+  {
+   "symbol": "GRASIM",
+   "price": 3171.1,
+   "change_pct": 1.02
+  },
+  {
+   "symbol": "TITAN",
+   "price": 4813.7,
    "change_pct": 1.01
-  },
-  {
-   "symbol": "EICHERMOT",
-   "price": 8333.0,
-   "change_pct": 0.98
-  },
-  {
-   "symbol": "TATACONSUM",
-   "price": 1142.1,
-   "change_pct": 0.89
   }
  ],
  "losers": [
   {
-   "symbol": "HINDALCO",
-   "price": 905.95,
-   "change_pct": -2.4
+   "symbol": "RELIANCE",
+   "price": 1278.8,
+   "change_pct": -3.48
   },
   {
-   "symbol": "ADANIENT",
-   "price": 2457.6,
-   "change_pct": -2.19
+   "symbol": "JSWSTEEL",
+   "price": 1315.0,
+   "change_pct": -3.21
   },
   {
-   "symbol": "TECHM",
-   "price": 946.5,
-   "change_pct": -1.64
+   "symbol": "HCLTECH",
+   "price": 1556.5,
+   "change_pct": -3.0
   },
   {
-   "symbol": "HINDUNILVR",
-   "price": 2198.1,
-   "change_pct": -1.59
+   "symbol": "WIPRO",
+   "price": 200.03,
+   "change_pct": -2.09
   },
   {
    "symbol": "INFY",
-   "price": 1209.0,
-   "change_pct": -1.55
+   "price": 1228.0,
+   "change_pct": -1.98
   }
  ]
 }
