@@ -1,6 +1,6 @@
 {
  "status": "live",
- "as_of_ist": "12 Dec 2026, 11:30",
+ "as_of_ist": "13 Dec 2026, 10:17",
  "market_open": false,
  "indices": [
   {
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "BEL",
-   "price": 419.3,
-   "change_pct": 1.85
+   "symbol": "TMPV",
+   "price": 266.65,
+   "change_pct": 3.35
+  },
+  {
+   "symbol": "BPCL",
+   "price": 305.0,
+   "change_pct": 3.11
+  },
+  {
+   "symbol": "AXISBANK",
+   "price": 1467.5,
+   "change_pct": 3.05
   },
   {
    "symbol": "M&M",
-   "price": 3406.0,
-   "change_pct": 1.19
+   "price": 3480.0,
+   "change_pct": 2.17
   },
   {
-   "symbol": "MARUTI",
-   "price": 13659.0,
-   "change_pct": 1.18
-  },
-  {
-   "symbol": "GRASIM",
-   "price": 3171.1,
-   "change_pct": 1.02
-  },
-  {
-   "symbol": "TITAN",
-   "price": 4813.7,
-   "change_pct": 1.01
+   "symbol": "BAJFINANCE",
+   "price": 1096.0,
+   "change_pct": 2.11
   }
  ],
  "losers": [
   {
-   "symbol": "RELIANCE",
-   "price": 1278.8,
-   "change_pct": -3.48
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "price": 1315.0,
-   "change_pct": -3.21
-  },
-  {
-   "symbol": "HCLTECH",
-   "price": 1556.5,
-   "change_pct": -3.0
-  },
-  {
-   "symbol": "WIPRO",
-   "price": 200.03,
-   "change_pct": -2.09
+   "symbol": "DRREDDY",
+   "price": 1367.8,
+   "change_pct": -3.47
   },
   {
    "symbol": "INFY",
-   "price": 1228.0,
-   "change_pct": -1.98
+   "price": 1204.0,
+   "change_pct": -1.95
+  },
+  {
+   "symbol": "ADANIENT",
+   "price": 2475.4,
+   "change_pct": -1.48
+  },
+  {
+   "symbol": "HCLTECH",
+   "price": 1536.1,
+   "change_pct": -1.31
+  },
+  {
+   "symbol": "WIPRO",
+   "price": 197.74,
+   "change_pct": -1.14
   }
  ]
 }
