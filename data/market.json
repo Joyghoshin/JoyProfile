@@ -1,16 +1,40 @@
 {
  "status": "live",
- "as_of_ist": "14 Dec 2026, 09:25",
- "market_open": true,
+ "as_of_ist": "15 Dec 2026, 01:36",
+ "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25938.15,
-   "change": 16.35,
-   "change_pct": 0.06,
+   "value": 25921.8,
+   "change": 202.35,
+   "change_pct": 0.79,
    "spark": [
-    25938.15
+    25930.55,
+    25926.85,
+    25911.2,
+    25917.9,
+    25935.1,
+    25894.7,
+    25892.3,
+    25890.85,
+    25892.95,
+    25903.75,
+    25856.55,
+    25806.3,
+    25838.45,
+    25884.65,
+    25855.35,
+    25862.25,
+    25846.95,
+    25872.9,
+    25866.4,
+    25824.0,
+    25836.25,
+    25866.1,
+    25860.25,
+    25853.65,
+    25885.85
    ]
   },
   {
@@ -20,86 +44,86 @@
    "change": 765.41,
    "change_pct": 0.91,
    "spark": [
-    83674.19,
-    83843.99,
-    83943.33,
-    83828.83,
-    83714.2,
-    83626.35,
-    83695.16,
-    83580.5,
-    83653.15,
-    83765.09,
-    83744.06,
-    83745.79,
-    84024.97,
-    84203.64,
-    84400.18,
-    84397.46,
-    84462.98,
-    84478.19,
-    84497.56,
-    84639.55,
-    84570.11,
-    84551.33,
-    84596.18,
-    84554.27,
-    84623.69
+    84592.09,
+    84572.02,
+    84509.67,
+    84516.51,
+    84560.41,
+    84410.78,
+    84394.27,
+    84395.27,
+    84422.29,
+    84460.03,
+    84302.64,
+    84136.36,
+    84233.94,
+    84404.81,
+    84308.32,
+    84319.36,
+    84274.74,
+    84386.44,
+    84361.76,
+    84227.34,
+    84252.94,
+    84359.95,
+    84339.73,
+    84337.19,
+    84350.37
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "SUNPHARMA",
-   "price": 1990.0,
-   "change_pct": 3.27
+   "symbol": "TMPV",
+   "price": 266.65,
+   "change_pct": 3.35
   },
   {
-   "symbol": "CIPLA",
-   "price": 1523.2,
-   "change_pct": 1.82
+   "symbol": "BPCL",
+   "price": 305.0,
+   "change_pct": 3.11
   },
   {
-   "symbol": "APOLLOHOSP",
-   "price": 9506.5,
-   "change_pct": 1.57
+   "symbol": "AXISBANK",
+   "price": 1467.5,
+   "change_pct": 3.05
   },
   {
-   "symbol": "BEL",
-   "price": 426.25,
-   "change_pct": 1.25
+   "symbol": "M&M",
+   "price": 3480.0,
+   "change_pct": 2.17
   },
   {
-   "symbol": "DRREDDY",
-   "price": 1384.6,
-   "change_pct": 1.23
+   "symbol": "BAJFINANCE",
+   "price": 1096.0,
+   "change_pct": 2.11
   }
  ],
  "losers": [
   {
-   "symbol": "HEROMOTOCO",
-   "price": 5221.5,
-   "change_pct": -5.11
+   "symbol": "DRREDDY",
+   "price": 1367.8,
+   "change_pct": -3.47
   },
   {
-   "symbol": "BHARTIARTL",
-   "price": 1997.8,
-   "change_pct": -1.29
+   "symbol": "INFY",
+   "price": 1204.0,
+   "change_pct": -1.95
   },
   {
-   "symbol": "SBIN",
-   "price": 1127.5,
-   "change_pct": -1.18
+   "symbol": "ADANIENT",
+   "price": 2475.4,
+   "change_pct": -1.48
   },
   {
-   "symbol": "MARUTI",
-   "price": 13624.0,
-   "change_pct": -0.92
+   "symbol": "HCLTECH",
+   "price": 1536.1,
+   "change_pct": -1.31
   },
   {
-   "symbol": "ITC",
-   "price": 302.9,
-   "change_pct": -0.85
+   "symbol": "WIPRO",
+   "price": 197.74,
+   "change_pct": -1.14
   }
  ]
 }
