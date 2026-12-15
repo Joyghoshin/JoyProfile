@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "15 Dec 2026, 15:43",
+ "as_of_ist": "16 Dec 2026, 05:24",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25900.6,
-   "change": -30.9,
-   "change_pct": -0.12,
+   "value": 25931.5,
+   "change": 9.7,
+   "change_pct": 0.04,
    "spark": [
     25950.65,
     25906.0,
@@ -41,8 +41,8 @@
    "name": "Sensex",
    "symbol": "^BSESN",
    "value": 84602.55,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -2.64,
+   "change_pct": -0.0,
    "spark": [
     84649.51,
     84525.78,
@@ -68,62 +68,62 @@
     84508.15,
     84502.71,
     84468.12,
-    84490.1
+    84489.0
    ]
   }
  ],
  "gainers": [
   {
    "symbol": "SUNPHARMA",
-   "price": 2042.6,
-   "change_pct": 2.59
+   "price": 1991.0,
+   "change_pct": 3.32
   },
   {
-   "symbol": "SBILIFE",
-   "price": 1813.0,
-   "change_pct": 2.2
+   "symbol": "HINDALCO",
+   "price": 924.7,
+   "change_pct": 2.13
   },
   {
-   "symbol": "LT",
-   "price": 4261.0,
-   "change_pct": 2.05
+   "symbol": "HDFCLIFE",
+   "price": 602.2,
+   "change_pct": 1.75
   },
   {
-   "symbol": "HEROMOTOCO",
-   "price": 5352.0,
-   "change_pct": 1.8
+   "symbol": "BAJAJFINSV",
+   "price": 1890.9,
+   "change_pct": 1.39
   },
   {
-   "symbol": "EICHERMOT",
-   "price": 8460.0,
-   "change_pct": 1.59
+   "symbol": "M&M",
+   "price": 3525.0,
+   "change_pct": 1.29
   }
  ],
  "losers": [
   {
-   "symbol": "INFY",
-   "price": 1164.1,
-   "change_pct": -2.11
+   "symbol": "HEROMOTOCO",
+   "price": 5257.5,
+   "change_pct": -4.45
   },
   {
-   "symbol": "POWERGRID",
-   "price": 263.5,
-   "change_pct": -1.77
+   "symbol": "TRENT",
+   "price": 3164.0,
+   "change_pct": -1.89
   },
   {
-   "symbol": "ADANIPORTS",
-   "price": 1837.9,
-   "change_pct": -1.32
+   "symbol": "ITC",
+   "price": 300.6,
+   "change_pct": -1.6
   },
   {
-   "symbol": "KOTAKBANK",
-   "price": 516.2,
-   "change_pct": -1.19
+   "symbol": "TMPV",
+   "price": 262.8,
+   "change_pct": -1.44
   },
   {
-   "symbol": "WIPRO",
-   "price": 194.19,
-   "change_pct": -1.02
+   "symbol": "BPCL",
+   "price": 300.6,
+   "change_pct": -1.44
   }
  ]
 }
