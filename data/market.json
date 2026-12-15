@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "15 Dec 2026, 12:46",
- "market_open": true,
+ "as_of_ist": "15 Dec 2026, 15:43",
+ "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25942.4,
-   "change": 10.9,
-   "change_pct": 0.04,
+   "value": 25900.6,
+   "change": -30.9,
+   "change_pct": -0.12,
    "spark": [
     25950.65,
     25906.0,
@@ -24,15 +24,25 @@
     25892.0,
     25931.6,
     25934.55,
-    25942.4
+    25936.75,
+    25980.8,
+    25972.85,
+    25964.25,
+    25963.1,
+    25939.5,
+    25944.15,
+    25927.2,
+    25921.45,
+    25913.0,
+    25939.55
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 84550.07,
-   "change": -52.48,
-   "change_pct": -0.06,
+   "value": 84602.55,
+   "change": 0.0,
+   "change_pct": 0.0,
    "spark": [
     84649.51,
     84525.78,
@@ -47,62 +57,73 @@
     84352.72,
     84398.16,
     84536.55,
-    84550.07
+    84534.33,
+    84549.04,
+    84671.8,
+    84642.8,
+    84626.65,
+    84628.4,
+    84556.47,
+    84564.49,
+    84508.15,
+    84502.71,
+    84468.12,
+    84490.1
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "TECHM",
-   "price": 971.4,
-   "change_pct": 2.36
-  },
-  {
-   "symbol": "TCS",
-   "price": 2665.0,
-   "change_pct": 1.93
-  },
-  {
-   "symbol": "APOLLOHOSP",
-   "price": 9535.5,
-   "change_pct": 1.88
+   "symbol": "SUNPHARMA",
+   "price": 2042.6,
+   "change_pct": 2.59
   },
   {
    "symbol": "SBILIFE",
-   "price": 1805.7,
-   "change_pct": 1.79
+   "price": 1813.0,
+   "change_pct": 2.2
   },
   {
-   "symbol": "HDFCLIFE",
-   "price": 612.8,
-   "change_pct": 1.76
+   "symbol": "LT",
+   "price": 4261.0,
+   "change_pct": 2.05
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "price": 5352.0,
+   "change_pct": 1.8
+  },
+  {
+   "symbol": "EICHERMOT",
+   "price": 8460.0,
+   "change_pct": 1.59
   }
  ],
  "losers": [
   {
-   "symbol": "KOTAKBANK",
-   "price": 515.0,
-   "change_pct": -1.42
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "price": 1841.0,
-   "change_pct": -1.15
+   "symbol": "INFY",
+   "price": 1164.1,
+   "change_pct": -2.11
   },
   {
    "symbol": "POWERGRID",
-   "price": 265.2,
-   "change_pct": -1.14
+   "price": 263.5,
+   "change_pct": -1.77
   },
   {
-   "symbol": "BRITANNIA",
-   "price": 4910.2,
-   "change_pct": -0.98
+   "symbol": "ADANIPORTS",
+   "price": 1837.9,
+   "change_pct": -1.32
   },
   {
-   "symbol": "ITC",
-   "price": 297.8,
-   "change_pct": -0.93
+   "symbol": "KOTAKBANK",
+   "price": 516.2,
+   "change_pct": -1.19
+  },
+  {
+   "symbol": "WIPRO",
+   "price": 194.19,
+   "change_pct": -1.02
   }
  ]
 }
