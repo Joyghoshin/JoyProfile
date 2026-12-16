@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "16 Dec 2026, 11:32",
- "market_open": true,
+ "as_of_ist": "16 Dec 2026, 20:27",
+ "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25779.6,
-   "change": -151.9,
-   "change_pct": -0.59,
+   "value": 25666.7,
+   "change": -233.9,
+   "change_pct": -0.9,
    "spark": [
     25811.8,
     25739.3,
@@ -19,15 +19,30 @@
     25773.15,
     25772.5,
     25791.35,
-    25779.8
+    25782.3,
+    25757.7,
+    25713.05,
+    25691.05,
+    25703.85,
+    25693.0,
+    25723.4,
+    25725.3,
+    25708.65,
+    25691.65,
+    25664.0,
+    25692.05,
+    25663.45,
+    25677.45,
+    25657.65,
+    25651.25
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83985.2,
-   "change": -617.34,
-   "change_pct": -0.73,
+   "value": 83528.36,
+   "change": -931.55,
+   "change_pct": -1.1,
    "spark": [
     84084.92,
     83821.09,
@@ -37,62 +52,78 @@
     84065.55,
     83922.37,
     83941.94,
-    83985.2
+    84001.15,
+    83980.4,
+    83914.0,
+    83750.73,
+    83667.88,
+    83707.73,
+    83696.68,
+    83778.45,
+    83762.54,
+    83717.56,
+    83671.36,
+    83558.57,
+    83652.29,
+    83572.87,
+    83624.73,
+    83564.73,
+    83528.24
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "SBILIFE",
-   "price": 1816.0,
-   "change_pct": 2.37
-  },
-  {
-   "symbol": "LT",
-   "price": 4352.9,
-   "change_pct": 2.16
+   "symbol": "SUNPHARMA",
+   "price": 2084.3,
+   "change_pct": 2.04
   },
   {
    "symbol": "NESTLEIND",
-   "price": 1309.6,
-   "change_pct": 1.73
+   "price": 1315.0,
+   "change_pct": 2.03
+  },
+  {
+   "symbol": "BRITANNIA",
+   "price": 4935.0,
+   "change_pct": 1.57
+  },
+  {
+   "symbol": "TATASTEEL",
+   "price": 162.26,
+   "change_pct": 1.41
   },
   {
    "symbol": "JSWSTEEL",
-   "price": 1321.1,
-   "change_pct": 1.43
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "price": 2070.0,
-   "change_pct": 1.34
+   "price": 1312.5,
+   "change_pct": 0.77
   }
  ],
  "losers": [
   {
    "symbol": "HCLTECH",
-   "price": 1472.3,
-   "change_pct": -3.7
-  },
-  {
-   "symbol": "INFY",
-   "price": 1128.0,
-   "change_pct": -3.1
-  },
-  {
-   "symbol": "TRENT",
-   "price": 3111.6,
-   "change_pct": -2.89
+   "price": 1462.0,
+   "change_pct": -4.37
   },
   {
    "symbol": "SBIN",
-   "price": 1089.6,
-   "change_pct": -2.66
+   "price": 1074.0,
+   "change_pct": -4.06
   },
   {
-   "symbol": "TECHM",
-   "price": 941.0,
-   "change_pct": -1.81
+   "symbol": "INFY",
+   "price": 1127.8,
+   "change_pct": -3.12
+  },
+  {
+   "symbol": "WIPRO",
+   "price": 188.67,
+   "change_pct": -2.84
+  },
+  {
+   "symbol": "TCS",
+   "price": 2562.1,
+   "change_pct": -2.58
   }
  ]
 }
