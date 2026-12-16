@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "16 Dec 2026, 20:27",
+ "as_of_ist": "17 Dec 2026, 01:15",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25666.7,
-   "change": -233.9,
-   "change_pct": -0.9,
+   "value": 25900.6,
+   "change": -30.9,
+   "change_pct": -0.12,
    "spark": [
     25811.8,
     25739.3,
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83528.36,
-   "change": -931.55,
-   "change_pct": -1.1,
+   "value": 84459.91,
+   "change": -142.64,
+   "change_pct": -0.17,
    "spark": [
     84084.92,
     83821.09,
@@ -75,55 +75,55 @@
  "gainers": [
   {
    "symbol": "SUNPHARMA",
-   "price": 2084.3,
-   "change_pct": 2.04
+   "price": 2042.6,
+   "change_pct": 2.59
   },
   {
-   "symbol": "NESTLEIND",
-   "price": 1315.0,
-   "change_pct": 2.03
+   "symbol": "SBILIFE",
+   "price": 1813.0,
+   "change_pct": 2.2
   },
   {
-   "symbol": "BRITANNIA",
-   "price": 4935.0,
-   "change_pct": 1.57
+   "symbol": "LT",
+   "price": 4261.0,
+   "change_pct": 2.05
   },
   {
-   "symbol": "TATASTEEL",
-   "price": 162.26,
-   "change_pct": 1.41
+   "symbol": "HEROMOTOCO",
+   "price": 5352.0,
+   "change_pct": 1.8
   },
   {
-   "symbol": "JSWSTEEL",
-   "price": 1312.5,
-   "change_pct": 0.77
+   "symbol": "EICHERMOT",
+   "price": 8460.0,
+   "change_pct": 1.59
   }
  ],
  "losers": [
   {
-   "symbol": "HCLTECH",
-   "price": 1462.0,
-   "change_pct": -4.37
-  },
-  {
-   "symbol": "SBIN",
-   "price": 1074.0,
-   "change_pct": -4.06
-  },
-  {
    "symbol": "INFY",
-   "price": 1127.8,
-   "change_pct": -3.12
+   "price": 1164.1,
+   "change_pct": -2.11
+  },
+  {
+   "symbol": "POWERGRID",
+   "price": 263.5,
+   "change_pct": -1.77
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "price": 1837.9,
+   "change_pct": -1.32
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "price": 516.2,
+   "change_pct": -1.19
   },
   {
    "symbol": "WIPRO",
-   "price": 188.67,
-   "change_pct": -2.84
-  },
-  {
-   "symbol": "TCS",
-   "price": 2562.1,
-   "change_pct": -2.58
+   "price": 194.19,
+   "change_pct": -1.02
   }
  ]
 }
