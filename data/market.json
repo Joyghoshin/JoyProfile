@@ -1,25 +1,25 @@
 {
  "status": "live",
- "as_of_ist": "18 Dec 2026, 15:36",
+ "as_of_ist": "18 Dec 2026, 21:32",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25808.05,
-   "change": 147.8,
-   "change_pct": 0.58,
+   "value": 25728.55,
+   "change": 68.3,
+   "change_pct": 0.27,
    "spark": [
     25590.75,
     25561.05,
-    25625.5,
-    25637.65,
-    25652.15,
-    25705.2,
+    25625.7,
+    25637.5,
+    25652.25,
+    25704.75,
     25720.1,
     25759.1,
     25743.1,
-    25765.8,
+    25765.75,
     25706.8,
     25722.5,
     25749.6,
@@ -31,18 +31,18 @@
     25758.65,
     25762.5,
     25780.1,
-    25778.1,
+    25778.3,
     25765.1,
-    25798.25,
-    25808.1
+    25798.35,
+    25809.05
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83895.28,
-   "change": 308.73,
-   "change_pct": 0.37,
+   "value": 83912.12,
+   "change": 325.57,
+   "change_pct": 0.39,
    "spark": [
     83335.62,
     83219.1,
@@ -68,62 +68,62 @@
     83866.0,
     83813.44,
     83906.72,
-    83893.47
+    83912.25
    ]
   }
  ],
  "gainers": [
   {
-   "symbol": "CIPLA",
-   "price": 1584.0,
-   "change_pct": 4.18
-  },
-  {
    "symbol": "SUNPHARMA",
-   "price": 2160.5,
-   "change_pct": 4.12
+   "price": 2170.8,
+   "change_pct": 4.62
   },
   {
-   "symbol": "HINDALCO",
-   "price": 935.95,
-   "change_pct": 2.38
+   "symbol": "CIPLA",
+   "price": 1589.5,
+   "change_pct": 4.54
+  },
+  {
+   "symbol": "TECHM",
+   "price": 960.8,
+   "change_pct": 3.15
   },
   {
    "symbol": "SBIN",
-   "price": 1107.0,
-   "change_pct": 2.23
+   "price": 1112.0,
+   "change_pct": 2.7
   },
   {
-   "symbol": "NESTLEIND",
-   "price": 1329.5,
-   "change_pct": 2.11
+   "symbol": "TCS",
+   "price": 2540.0,
+   "change_pct": 1.8
   }
  ],
  "losers": [
   {
+   "symbol": "BHARTIARTL",
+   "price": 2002.4,
+   "change_pct": -1.75
+  },
+  {
    "symbol": "AXISBANK",
-   "price": 1412.3,
-   "change_pct": -1.22
+   "price": 1405.4,
+   "change_pct": -1.7
   },
   {
    "symbol": "ICICIBANK",
-   "price": 1642.5,
-   "change_pct": -1.02
+   "price": 1636.3,
+   "change_pct": -1.4
   },
   {
-   "symbol": "BHARTIARTL",
-   "price": 2018.0,
-   "change_pct": -0.98
+   "symbol": "HDFCLIFE",
+   "price": 596.7,
+   "change_pct": -1.21
   },
   {
-   "symbol": "DRREDDY",
-   "price": 1381.7,
-   "change_pct": -0.96
-  },
-  {
-   "symbol": "M&M",
-   "price": 3479.0,
-   "change_pct": -0.38
+   "symbol": "BEL",
+   "price": 419.2,
+   "change_pct": -0.9
   }
  ]
 }
