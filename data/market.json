@@ -1,6 +1,6 @@
 {
  "status": "live",
- "as_of_ist": "18 Dec 2026, 23:17",
+ "as_of_ist": "19 Dec 2026, 22:43",
  "market_open": false,
  "indices": [
   {
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83912.12,
-   "change": 325.57,
-   "change_pct": 0.39,
+   "value": 83654.4,
+   "change": 67.85,
+   "change_pct": 0.08,
    "spark": [
     83335.62,
     83219.1,
