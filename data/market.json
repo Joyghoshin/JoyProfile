@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "21 Dec 2026, 16:46",
+ "as_of_ist": "22 Dec 2026, 01:08",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25562.55,
-   "change": -166.0,
-   "change_pct": -0.65,
+   "value": 25728.55,
+   "change": 68.3,
+   "change_pct": 0.27,
    "spark": [
     25607.65,
     25611.25,
@@ -34,15 +34,15 @@
     25543.25,
     25551.35,
     25544.1,
-    25553.4
+    25553.7
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 83165.62,
-   "change": -488.78,
-   "change_pct": -0.58,
+   "value": 83654.4,
+   "change": 67.85,
+   "change_pct": 0.08,
    "spark": [
     83309.48,
     83308.73,
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "TITAN",
-   "price": 4742.0,
-   "change_pct": 1.7
+   "symbol": "SUNPHARMA",
+   "price": 2170.8,
+   "change_pct": 4.62
   },
   {
-   "symbol": "BEL",
-   "price": 426.15,
-   "change_pct": 1.66
+   "symbol": "CIPLA",
+   "price": 1589.5,
+   "change_pct": 4.54
   },
   {
-   "symbol": "WIPRO",
-   "price": 189.6,
-   "change_pct": 1.5
+   "symbol": "TECHM",
+   "price": 960.8,
+   "change_pct": 3.15
   },
   {
-   "symbol": "INFY",
-   "price": 1115.0,
-   "change_pct": 1.47
+   "symbol": "SBIN",
+   "price": 1112.0,
+   "change_pct": 2.7
   },
   {
-   "symbol": "TRENT",
-   "price": 3235.0,
-   "change_pct": 1.22
+   "symbol": "TCS",
+   "price": 2540.0,
+   "change_pct": 1.8
   }
  ],
  "losers": [
   {
-   "symbol": "ADANIENT",
-   "price": 2265.8,
-   "change_pct": -5.03
+   "symbol": "BHARTIARTL",
+   "price": 2002.4,
+   "change_pct": -1.75
   },
   {
-   "symbol": "DRREDDY",
-   "price": 1327.0,
-   "change_pct": -4.24
+   "symbol": "AXISBANK",
+   "price": 1405.4,
+   "change_pct": -1.7
   },
   {
-   "symbol": "CIPLA",
-   "price": 1525.6,
-   "change_pct": -4.02
+   "symbol": "ICICIBANK",
+   "price": 1636.3,
+   "change_pct": -1.4
   },
   {
-   "symbol": "ULTRACEMCO",
-   "price": 11790.0,
-   "change_pct": -2.71
+   "symbol": "HDFCLIFE",
+   "price": 596.7,
+   "change_pct": -1.21
   },
   {
-   "symbol": "SBIN",
-   "price": 1083.0,
-   "change_pct": -2.61
+   "symbol": "BEL",
+   "price": 419.2,
+   "change_pct": -0.9
   }
  ]
 }
