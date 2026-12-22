@@ -1,48 +1,48 @@
 {
  "status": "live",
- "as_of_ist": "22 Dec 2026, 22:51",
+ "as_of_ist": "23 Dec 2026, 01:01",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25465.2,
-   "change": -97.35,
-   "change_pct": -0.38,
+   "value": 25562.55,
+   "change": -166.0,
+   "change_pct": -0.65,
    "spark": [
     25465.5,
     25429.45,
-    25426.75,
+    25426.4,
     25422.4,
     25434.0,
-    25425.0,
+    25424.85,
     25450.0,
-    25418.7,
-    25395.65,
+    25418.55,
+    25395.7,
     25387.95,
-    25371.2,
+    25371.25,
     25343.15,
     25313.2,
-    25264.75,
+    25263.8,
     25281.55,
     25268.55,
-    25321.8,
+    25321.95,
     25332.2,
-    25373.9,
+    25374.2,
     25375.55,
     25381.6,
     25439.75,
     25415.95,
     25433.2,
-    25445.5
+    25446.15
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 82756.25,
-   "change": -521.57,
-   "change_pct": -0.63,
+   "value": 83277.82,
+   "change": -376.58,
+   "change_pct": -0.45,
    "spark": [
     82877.81,
     82752.38,
@@ -75,55 +75,55 @@
  "gainers": [
   {
    "symbol": "TITAN",
-   "price": 4800.0,
+   "price": 4742.0,
+   "change_pct": 1.7
+  },
+  {
+   "symbol": "BEL",
+   "price": 426.15,
+   "change_pct": 1.66
+  },
+  {
+   "symbol": "WIPRO",
+   "price": 189.6,
+   "change_pct": 1.5
+  },
+  {
+   "symbol": "INFY",
+   "price": 1115.0,
+   "change_pct": 1.47
+  },
+  {
+   "symbol": "TRENT",
+   "price": 3235.0,
    "change_pct": 1.22
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "price": 1315.2,
-   "change_pct": 1.13
-  },
-  {
-   "symbol": "TCS",
-   "price": 2533.0,
-   "change_pct": 0.77
-  },
-  {
-   "symbol": "POWERGRID",
-   "price": 268.45,
-   "change_pct": 0.66
-  },
-  {
-   "symbol": "ULTRACEMCO",
-   "price": 11844.0,
-   "change_pct": 0.46
   }
  ],
  "losers": [
   {
-   "symbol": "ASIANPAINT",
-   "price": 2485.0,
-   "change_pct": -2.55
+   "symbol": "ADANIENT",
+   "price": 2265.8,
+   "change_pct": -5.03
   },
   {
-   "symbol": "SBILIFE",
-   "price": 1747.9,
-   "change_pct": -2.42
+   "symbol": "DRREDDY",
+   "price": 1327.0,
+   "change_pct": -4.24
   },
   {
-   "symbol": "TATACONSUM",
-   "price": 1134.1,
-   "change_pct": -1.8
+   "symbol": "CIPLA",
+   "price": 1525.6,
+   "change_pct": -4.02
   },
   {
-   "symbol": "BAJFINANCE",
-   "price": 1067.7,
-   "change_pct": -1.59
+   "symbol": "ULTRACEMCO",
+   "price": 11790.0,
+   "change_pct": -2.71
   },
   {
-   "symbol": "GRASIM",
-   "price": 3061.5,
-   "change_pct": -1.55
+   "symbol": "SBIN",
+   "price": 1083.0,
+   "change_pct": -2.61
   }
  ]
 }
