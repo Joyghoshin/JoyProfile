@@ -1,14 +1,14 @@
 {
  "status": "live",
- "as_of_ist": "28 Dec 2026, 18:04",
+ "as_of_ist": "29 Dec 2026, 02:04",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25390.65,
-   "change": 110.25,
-   "change_pct": 0.44,
+   "value": 25280.4,
+   "change": -245.6,
+   "change_pct": -0.96,
    "spark": [
     25178.85,
     25217.1,
@@ -17,19 +17,19 @@
     25295.25,
     25334.55,
     25358.4,
-    25348.8,
+    25348.7,
     25358.5,
     25327.7,
     25319.1,
     25258.9,
-    25276.35,
+    25276.45,
     25302.6,
     25308.75,
-    25310.75,
+    25310.65,
     25314.1,
     25308.8,
     25316.7,
-    25305.0,
+    25303.7,
     25313.75,
     25340.7,
     25344.05,
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 82519.08,
-   "change": 339.88,
-   "change_pct": 0.41,
+   "value": 82179.2,
+   "change": -786.12,
+   "change_pct": -0.95,
    "spark": [
     81888.47,
     82035.89,
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "DRREDDY",
-   "price": 1358.5,
-   "change_pct": 2.18
+   "symbol": "ADANIENT",
+   "price": 2286.8,
+   "change_pct": 1.19
   },
   {
-   "symbol": "ADANIPORTS",
-   "price": 1835.8,
-   "change_pct": 2.14
+   "symbol": "GRASIM",
+   "price": 3123.4,
+   "change_pct": 0.66
   },
   {
-   "symbol": "TECHM",
-   "price": 904.2,
-   "change_pct": 1.52
+   "symbol": "TRENT",
+   "price": 3211.0,
+   "change_pct": 0.23
   },
   {
-   "symbol": "BAJFINANCE",
-   "price": 1089.7,
-   "change_pct": 1.37
+   "symbol": "HINDALCO",
+   "price": 919.55,
+   "change_pct": 0.2
   },
   {
-   "symbol": "KOTAKBANK",
-   "price": 516.75,
-   "change_pct": 1.32
+   "symbol": "JSWSTEEL",
+   "price": 1309.4,
+   "change_pct": 0.17
   }
  ],
  "losers": [
   {
-   "symbol": "TATACONSUM",
-   "price": 1124.8,
-   "change_pct": -1.33
+   "symbol": "TECHM",
+   "price": 890.7,
+   "change_pct": -3.61
   },
   {
-   "symbol": "BRITANNIA",
-   "price": 4640.0,
-   "change_pct": -1.1
+   "symbol": "HINDUNILVR",
+   "price": 2125.0,
+   "change_pct": -2.92
   },
   {
-   "symbol": "ADANIENT",
-   "price": 2263.5,
-   "change_pct": -1.02
+   "symbol": "BEL",
+   "price": 412.4,
+   "change_pct": -2.72
   },
   {
-   "symbol": "MARUTI",
-   "price": 13150.0,
-   "change_pct": -0.61
+   "symbol": "WIPRO",
+   "price": 182.13,
+   "change_pct": -2.64
   },
   {
-   "symbol": "SBILIFE",
-   "price": 1734.5,
-   "change_pct": -0.29
+   "symbol": "BHARTIARTL",
+   "price": 1940.0,
+   "change_pct": -2.51
   }
  ]
 }
