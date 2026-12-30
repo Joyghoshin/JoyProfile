@@ -1,48 +1,48 @@
 {
  "status": "live",
- "as_of_ist": "30 Dec 2026, 22:55",
+ "as_of_ist": "31 Dec 2026, 01:18",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25078.65,
-   "change": -196.2,
-   "change_pct": -0.78,
+   "value": 25274.85,
+   "change": -115.8,
+   "change_pct": -0.46,
    "spark": [
-    25435.3,
+    25435.5,
     25474.45,
     25446.3,
     25427.25,
-    25408.85,
+    25409.5,
     25368.2,
     25342.85,
-    25269.0,
+    25268.7,
     25252.9,
-    25280.75,
+    25280.6,
     25256.6,
     25225.2,
-    25195.85,
+    25195.55,
     25149.7,
     25149.6,
-    25117.15,
-    25077.1,
-    25070.6,
-    25085.6,
-    25107.8,
+    25117.25,
+    25076.5,
+    25071.15,
+    25085.2,
+    25107.3,
     25110.6,
-    25106.65,
+    25105.65,
     25074.1,
-    25060.65,
+    25060.15,
     25149.35
    ]
   },
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 81642.69,
-   "change": -539.29,
-   "change_pct": -0.66,
+   "value": 82181.98,
+   "change": -337.1,
+   "change_pct": -0.41,
    "spark": [
     82742.59,
     82870.74,
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "POWERGRID",
-   "price": 273.7,
-   "change_pct": 2.62
+   "symbol": "TRENT",
+   "price": 3264.0,
+   "change_pct": 1.65
   },
   {
-   "symbol": "WIPRO",
-   "price": 187.94,
-   "change_pct": 2.6
+   "symbol": "BRITANNIA",
+   "price": 4713.8,
+   "change_pct": 1.59
   },
   {
-   "symbol": "ULTRACEMCO",
-   "price": 11995.0,
-   "change_pct": 2.39
+   "symbol": "SUNPHARMA",
+   "price": 2167.5,
+   "change_pct": 0.86
   },
   {
-   "symbol": "BAJFINANCE",
-   "price": 1115.4,
-   "change_pct": 2.3
+   "symbol": "JSWSTEEL",
+   "price": 1318.9,
+   "change_pct": 0.69
   },
   {
-   "symbol": "GRASIM",
-   "price": 3176.0,
-   "change_pct": 2.14
+   "symbol": "BHARTIARTL",
+   "price": 1954.0,
+   "change_pct": 0.39
   }
  ],
  "losers": [
   {
-   "symbol": "BRITANNIA",
-   "price": 4519.9,
-   "change_pct": -4.11
+   "symbol": "BEL",
+   "price": 400.0,
+   "change_pct": -3.33
   },
   {
    "symbol": "TATACONSUM",
-   "price": 1057.2,
-   "change_pct": -3.52
+   "price": 1095.8,
+   "change_pct": -2.58
   },
   {
    "symbol": "HINDALCO",
-   "price": 875.05,
-   "change_pct": -2.96
+   "price": 901.7,
+   "change_pct": -1.78
   },
   {
-   "symbol": "DRREDDY",
-   "price": 1324.9,
-   "change_pct": -2.44
+   "symbol": "CIPLA",
+   "price": 1513.0,
+   "change_pct": -1.68
   },
   {
-   "symbol": "JSWSTEEL",
-   "price": 1286.8,
-   "change_pct": -2.43
+   "symbol": "SBIN",
+   "price": 1085.1,
+   "change_pct": -1.52
   }
  ]
 }
