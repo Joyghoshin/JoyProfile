@@ -1,6 +1,6 @@
 {
  "status": "live",
- "as_of_ist": "01 Jan 2027, 17:24",
+ "as_of_ist": "01 Jan 2027, 23:24",
  "market_open": false,
  "indices": [
   {
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 82154.55,
-   "change": -94.64,
-   "change_pct": -0.12,
+   "value": 82228.83,
+   "change": -20.36,
+   "change_pct": -0.02,
    "spark": [
     81959.07,
     81901.31,
