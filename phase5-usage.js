@@ -6,9 +6,9 @@
   if (!root) return;
 
   var RAW = "https://raw.githubusercontent.com/Joyghoshin/JoyProfile/main/";
-  var APPS = ["yatra-ai-next", "digital-twin", "skybot", "dalal-street-ai", "yatra-ai", "rootcause-ai", "pcmace-ai", "doubtmail-ai"];
+  var APPS = ["yatra-ai-next", "digital-twin", "skybot", "dalal-street-ai", "yatra-ai", "rootcause-ai", "pcmace-ai", "doubtmail-ai", "forgeflow-claude"];
   var NAMES = { "yatra-ai-next": "Yatra AI Next", "digital-twin": "Digital Twin", "skybot": "SkyBot", "dalal-street-ai": "Dalal Street AI",
-    "yatra-ai": "Yatra AI", "rootcause-ai": "RootCause AI", "pcmace-ai": "PCMACE AI", "doubtmail-ai": "DoubtMail AI" };
+    "yatra-ai": "Yatra AI", "rootcause-ai": "RootCause AI", "pcmace-ai": "PCMACE AI", "doubtmail-ai": "DoubtMail AI", "forgeflow-claude": "ForgeFlow Claude" };
   var OTHER = "other";
   function colorOf(app) { var i = APPS.indexOf(app); return i < 0 ? "var(--u-other)" : "var(--u" + (i + 1) + ")"; }
   function nameOf(app) { return NAMES[app] || (app === OTHER ? "Other" : app); }

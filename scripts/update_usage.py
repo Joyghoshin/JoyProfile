@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 IST = ZoneInfo("Asia/Kolkata")
 DATA = Path(__file__).resolve().parent.parent / "data"
 APPS = ["yatra-ai-next", "digital-twin", "skybot", "dalal-street-ai",
-        "yatra-ai", "rootcause-ai", "pcmace-ai", "doubtmail-ai"]
+        "yatra-ai", "rootcause-ai", "pcmace-ai", "doubtmail-ai", "forgeflow-claude"]
 DAYS = 30
 ROW_LIMIT = 8000  # per app; same ceiling the tracker's own dashboard uses
 

@@ -36,3 +36,12 @@ def test_truncation_flag():
     ts = ms(2026, 12, 1, 9)
     rows = {"skybot": [row(ts)] * u.ROW_LIMIT}
     assert u.aggregate(rows, NOW)["truncated_apps"] == ["skybot"]
+
+
+def test_forgeflow_claude_is_read_and_counted():
+    assert "forgeflow-claude" in u.APPS
+    rows = {"forgeflow-claude": [row(ms(2026, 12, 4, 9), model="nvidia/nemotron", tokens=300, feature="Engineering Agent")]}
+    out = u.aggregate(rows, NOW)
+    last = out["daily"][-1]
+    assert last["calls"] == {"forgeflow-claude": 1} and last["tokens"] == 300
+    assert "Engineering Agent" not in str(out)
