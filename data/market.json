@@ -1,26 +1,26 @@
 {
  "status": "live",
- "as_of_ist": "02 Jan 2027, 01:43",
+ "as_of_ist": "03 Jan 2027, 00:08",
  "market_open": false,
  "indices": [
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "value": 25309.9,
-   "change": 231.25,
-   "change_pct": 0.92,
+   "value": 25275.5,
+   "change": -34.4,
+   "change_pct": -0.14,
    "spark": [
     25204.45,
     25183.8,
-    25242.75,
+    25242.15,
     25240.35,
     25275.45,
-    25282.25,
+    25282.15,
     25287.8,
     25293.3,
-    25283.65,
+    25283.8,
     25275.85,
-    25283.9,
+    25284.05,
     25301.6,
     25307.15,
     25318.25,
@@ -28,7 +28,7 @@
     25313.9,
     25330.25,
     25270.0,
-    25255.85,
+    25255.75,
     25264.05,
     25272.45,
     25285.95,
@@ -40,9 +40,9 @@
   {
    "name": "Sensex",
    "symbol": "^BSESN",
-   "value": 82249.19,
-   "change": 702.77,
-   "change_pct": 0.86,
+   "value": 82154.55,
+   "change": -94.64,
+   "change_pct": -0.12,
    "spark": [
     81959.07,
     81901.31,
@@ -74,56 +74,56 @@
  ],
  "gainers": [
   {
-   "symbol": "HINDALCO",
-   "price": 908.95,
-   "change_pct": 3.87
+   "symbol": "EICHERMOT",
+   "price": 8846.0,
+   "change_pct": 4.25
   },
   {
-   "symbol": "TCS",
-   "price": 2518.9,
-   "change_pct": 3.56
+   "symbol": "NESTLEIND",
+   "price": 1310.0,
+   "change_pct": 2.04
   },
   {
-   "symbol": "KOTAKBANK",
-   "price": 521.7,
-   "change_pct": 3.04
+   "symbol": "AXISBANK",
+   "price": 1423.2,
+   "change_pct": 1.53
   },
   {
-   "symbol": "HCLTECH",
-   "price": 1434.5,
-   "change_pct": 2.68
+   "symbol": "TRENT",
+   "price": 3423.0,
+   "change_pct": 1.33
   },
   {
-   "symbol": "APOLLOHOSP",
-   "price": 9618.0,
-   "change_pct": 2.61
+   "symbol": "MARUTI",
+   "price": 13000.0,
+   "change_pct": 0.95
   }
  ],
  "losers": [
   {
-   "symbol": "ULTRACEMCO",
-   "price": 11590.0,
-   "change_pct": -3.38
+   "symbol": "SBILIFE",
+   "price": 1677.7,
+   "change_pct": -2.74
   },
   {
-   "symbol": "SUNPHARMA",
-   "price": 2136.0,
-   "change_pct": -3.18
+   "symbol": "ADANIPORTS",
+   "price": 1817.9,
+   "change_pct": -2.16
   },
   {
-   "symbol": "GRASIM",
-   "price": 3120.2,
-   "change_pct": -1.76
+   "symbol": "BPCL",
+   "price": 288.8,
+   "change_pct": -2.1
   },
   {
-   "symbol": "TITAN",
-   "price": 4721.0,
-   "change_pct": -1.55
+   "symbol": "CIPLA",
+   "price": 1482.1,
+   "change_pct": -1.74
   },
   {
-   "symbol": "WIPRO",
-   "price": 185.26,
-   "change_pct": -1.43
+   "symbol": "HEROMOTOCO",
+   "price": 5260.0,
+   "change_pct": -1.31
   }
  ]
 }
